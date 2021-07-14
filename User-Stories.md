@@ -5,7 +5,7 @@
 - As an unauthenticated user, I should not be able to create or delete decks.
 
 # Authenticated User
-- As an authenticated user, I should be able to search for decks and see the contents in the decks.
+- As an authenticated user, I should be able to search for decks by title and/or tag and see the contents in the decks.
 - As an authenticated user, I should be able to create or delete my own decks.
 - As an authenticated user, I should be able to associate tag(s) with my decks. (possible logo)
 - As an authenticated user, I cannot delete decks that I do not own.
