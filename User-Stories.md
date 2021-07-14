@@ -11,5 +11,5 @@
 - As an authenticated user, if I delete my account, my decks will be deleted.
 - As an authenticated user, I can study available decks. When I study a deck I should see the question first and be able to reveal the answer later.
 
-#Bonus
+# Bonus
 - As an user on the website, I chat with other users in the chatroom.
