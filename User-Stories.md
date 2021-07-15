@@ -1,8 +1,13 @@
-# Unauthenticated User
-- As an unauthenticated user, I should be able to search for decks by title and/or tag and see the contents in the decks.
-- As an unauthenticated user, when I try to study a deck it will show a modal prompting me to log in/sign up.
-- As an unauthenticated user, I should be able to sign up for an account or sign into an existing account.
-- As an unauthenticated user, I should not be able to create or delete decks.
+# As a user, I should be able to create and delete decks
+- Have a button that will let user create a deck
+- Have a button that will let user delete a deck
+
+# As a user, I should be able to study decks
+- Be able to study a deck using a study button
+- Search for decks by title and/or tag and see the contents in the decks.
+- Attempting to study a deck will show a modal prompting to log in/sign up.
+- Show the question first, clicking on the card shows answer
+- Scroll to the next card with a side button
 
 # Authenticated User
 - As an authenticated user, I should be able to search for decks by title and/or tag and see the contents in the decks.
