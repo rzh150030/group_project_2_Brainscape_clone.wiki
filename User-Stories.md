@@ -1,15 +1,16 @@
-# As a user, I should be able to create and delete decks
+## Unauthenticated User
+### As a user, I should be able to create and delete decks
 - Have a button that will let user create a deck
 - Have a button that will let user delete a deck
 
-# As a user, I should be able to study decks
+### As a user, I should be able to study decks
 - Be able to study a deck using a study button
 - Search for decks by title and/or tag and see the contents in the decks.
 - Attempting to study a deck will show a modal prompting to log in/sign up.
 - Show the question first, clicking on the card shows answer
 - Scroll to the next card with a side button
 
-# Authenticated User
+## Authenticated User
 - As an authenticated user, I should be able to search for decks by title and/or tag and see the contents in the decks.
 - As an authenticated user, I should be able to create or delete my own decks.
 - As an authenticated user, I should be able to associate tag(s) with my decks. (possible logo)
