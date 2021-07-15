@@ -1,9 +1,9 @@
-# Create/Delete Decks
+- Create/Delete Decks
 
-# Study Decks
+- Study Decks
 
-# Tags/Categories
+- Tags/Categories
 
-# Search
+- Search
 
-# Bonus: Chatroom
+- Bonus: Chatroom
