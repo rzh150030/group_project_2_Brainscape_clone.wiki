@@ -6,7 +6,6 @@
 
 ### As a user, I should be able to study decks
 - Be able to study a deck using a study button
-- Attempting to study a deck will show a modal prompting to log in/sign up
 - Show the question first, clicking on the card shows answer
 - Scroll to the next card with a side button
 
