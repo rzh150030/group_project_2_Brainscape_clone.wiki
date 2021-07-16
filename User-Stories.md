@@ -3,7 +3,6 @@
 - Have a button that will let user create a deck
    - User can select which category to associate with that deck
 - Have a button that will let user delete a deck they own
-- Put cards that already exists in deck
 
 ### As a user, I should be able to study decks
 - Be able to study a deck using a study button
