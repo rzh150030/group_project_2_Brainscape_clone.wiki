@@ -1,1 +1,1 @@
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51315867288/in/dateposted-public/" title="PBrain (1)"><img src="https://live.staticflickr.com/65535/51315867288_c89dd319a1_b.jpg" width="1024" height="598" alt="PBrain (1)"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51326635147/in/dateposted-public/" title="PBrain (2)"><img src="https://live.staticflickr.com/65535/51326635147_d5f600e5da_m.jpg" width="240" height="162" alt="PBrain (2)"></a>
